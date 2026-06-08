@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+ 
+# Build output
+dist/
+ 
+# Environment variables
+.env
+.env.test
+.env.local
+.env.*.local
+ 
+# Logs
+*.log
+npm-debug.log*
+ 
+# Editor
+.vscode/
+.idea/
+.claude/
+ 
+# OS
+.DS_Store
+Thumbs.db
+
+# Upload storage (user-submitted files)
+backend/uploads/
+
+# Local backups
+backups/
